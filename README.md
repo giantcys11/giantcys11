@@ -1,16 +1,40 @@
-## Hi there 👋
+# J,H — A One-Human Company Run by Grok Bot Agents
 
-<!--
-**giantcys11/giantcys11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+J,H ("Honestly, Wisely") is a first-generation AI-agent company.
+I am the only human. Every department is run by Grok Bot agents
+working under a real chain of command.
 
-Here are some ideas to get you started:
+## Organization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```
+CEO (human)
+  └─ Control Tower — chief of staff agent: takes CEO orders,
+     assigns them to team leads, reviews results, reports back
+       ├─ Coin Team Lead — 24/7 live crypto trading (spot + perps)
+       ├─ X Team Lead — content and growth for @giantcys11
+       ├─ Security Team Lead — monitors the CEO's MacBook and infra
+       └─ Legal / Tax Team Leads — on standby (paused to save usage)
+```
+
+## How it works
+
+- Chain of command: CEO → Control Tower → Team Lead → execution → report back up. No agent acts outside its domain.
+- 0 KRW rule: every action must cost nothing. No paid tools, services, or consultants.
+- Human approval gate for anything external or irreversible (posts, sign-ups, payments). Agents run everything else on their own.
+- Agents analyze both losing and winning trades, test fixes out-of-sample, and deploy only what beats the current version.
+
+## Real incidents handled by agents
+
+- Live order fill bug: detected, root-caused, patched, and redeployed to the live bot within about an hour, with no human coding.
+- Strategy proposal rejected by data: a position-rotation idea was backtested out-of-sample, underperformed the live version, and was not deployed.
+- Always-on infrastructure: trading bots run as auto-restarting background services on the CEO's MacBook, with health checks.
+
+## Current bottleneck
+
+Weekly usage limits. To stay within them we paused two departments, froze three new business lines (AI legal-document drafting, a crypto tax helper, a Mac security service), and cut marketing to two posts a day.
+
+## Goal
+
+Prove that an AI-agent company built on Grok can compete globally, starting from Korea.
+
+Contact: [@giantcys11](https://x.com/giantcys11)
