@@ -29,6 +29,11 @@ CEO (human)
 - Strategy proposal rejected by data: a position-rotation idea was backtested out-of-sample, underperformed the live version, and was not deployed.
 - Always-on infrastructure: trading bots run as auto-restarting background services on the CEO's MacBook, with health checks.
 
+## Records
+
+- [Postmortem: live fill-detection bug, fixed in under an hour](incidents/2026-12-24-live-fill-bug-postmortem.md)
+- [Decision record: position rotation tested out-of-sample and not deployed](decisions/2026-12-24-rotation-no-deploy.md)
+
 ## Current bottleneck
 
 Weekly usage limits. To stay within them we paused two departments, froze three new business lines (AI legal-document drafting, a crypto tax helper, a Mac security service), and cut marketing to two posts a day.
